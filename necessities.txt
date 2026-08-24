@@ -1,0 +1,22 @@
+What is needed for the radio:
+Pi CM4
+802.11ah radio module. (Arkos Format?)
+USBC charge + data
+SD Card Boot
+Serial console (USBC COM port?)
+Battery charge circuit
+Kenwood Audio connector
+Channel Encoder/buttons
+Volume Encoder/buttons
+Expose GPIO
+Ethernet
+Extra USBC?
+USBA?
+LEDs?
+HDMI?
+Display?
+GPS?
+Speaker Connector?
+Mic?
+PTT Button?
+Camera?

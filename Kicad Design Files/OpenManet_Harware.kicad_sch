@@ -1,0 +1,266 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "211062ee-986d-4ef7-91e9-2db0f1c4e2a7")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 190.5 17.78)
+		(size 31.75 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "75ab2597-f512-48a9-a18c-054bc14cf5c0")
+		(property "Sheetname" "SD"
+			(at 190.5 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SD.kicad_sch"
+			(at 190.5 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 17.78)
+		(size 31.75 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "76b6cf24-5464-4740-8d83-0ef06a2ad551")
+		(property "Sheetname" "Audio"
+			(at 156.21 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio.kicad_sch"
+			(at 156.21 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 17.78)
+		(size 31.75 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "92367071-aa5b-4436-ace2-fcd87d9cfb46")
+		(property "Sheetname" "Compute Module"
+			(at 17.78 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CM.kicad_sch"
+			(at 17.78 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 52.07 17.78)
+		(size 31.75 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "92800219-5028-4eed-b85c-30dc9cd8e8fc")
+		(property "Sheetname" "Power"
+			(at 52.07 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 52.07 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 17.78)
+		(size 31.75 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a5334179-74b2-41ca-b59f-508c408965b0")
+		(property "Sheetname" "802.11ah"
+			(at 86.36 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "80211ah.kicad_sch"
+			(at 86.36 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 17.78)
+		(size 33.02 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c7383beb-b477-46c5-97e7-c0a027b8e891")
+		(property "Sheetname" "IO"
+			(at 120.65 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO.kicad_sch"
+			(at 120.65 39.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OpenManet_Harware"
+				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
