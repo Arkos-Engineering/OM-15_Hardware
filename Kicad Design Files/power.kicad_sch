@@ -3054,6 +3054,50 @@
 			)
 		)
 	)
+	(global_label "I2C0_SDA"
+		(shape bidirectional)
+		(at 116.84 43.18 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c82a70c-ac8f-4042-abcb-deccda39e1db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.766 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C0_SCL"
+		(shape bidirectional)
+		(at 116.84 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68c0d31a-ddbc-46e7-8086-f67bda0fdda7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.7055 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "V_BAT"
 		(shape output)
 		(at 177.8 53.34 0)
@@ -3094,50 +3138,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CHGR_I2C_SDA"
-		(shape bidirectional)
-		(at 116.84 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d740d89a-97e5-465e-807f-9a2a9c5d5e44")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.6646 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CHGR_I2C_SCL"
-		(shape bidirectional)
-		(at 116.84 45.72 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ea3413a6-64b0-44c9-86b6-a23406e2f74f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.6041 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
