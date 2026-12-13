@@ -379,13 +379,85 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "GENERIC_ALLOWED",
+          "name": "GENERIC_ALLOWED",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JLCPB Part#",
+          "name": "JLCPB Part#",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PACKAGE",
+          "name": "PACKAGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PART-NUMBER",
+          "name": "PART-NUMBER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "CLASSNAME",
+          "name": "CLASSNAME",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
-      "sort_asc": true,
+      "name": "",
+      "sort_asc": false,
       "sort_field": "Reference"
     },
     "bus_aliases": {},
@@ -437,7 +509,7 @@
         "uuid": "211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
       }
     ],
-    "used_designators": "J2-3,J5,J9,R8-9,R18-19,R21-22,R61-70,D1-2,D42-45,#PWR13-14,#PWR19-24,#PWR26-27,#PWR62,#PWR115-121,C88-89,C91-92,C100,C102,TP12,TP31,Q1,U8-10,SW_CH_DN1,SW_CH_UP1,SW_VOL_DN1,SW_VOL_UP1",
+    "used_designators": "J2-3,J5,J9,J11,R8-9,R12-19,R21-28,R61-70,D1-2,D42-45,#PWR3,#PWR13-14,#PWR18-24,#PWR26-27,#PWR62-64,#PWR115-121,C6,C88-89,C91-95,C100,C102,TP12,TP31,Q1,U8-10,SW_CH_DN1,SW_CH_UP1,SW_VOL_DN1,SW_VOL_UP1,FB3,L5",
     "variants": []
   },
   "sheets": [
