@@ -457,8 +457,8 @@
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
-      "sort_field": "Reference"
+      "sort_asc": true,
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -509,7 +509,7 @@
         "uuid": "211062ee-986d-4ef7-91e9-2db0f1c4e2a7"
       }
     ],
-    "used_designators": "J2-3,J5,J9,J11,R8-9,R12-19,R21-28,R61-70,D1-2,D42-45,#PWR3,#PWR13-14,#PWR18-24,#PWR26-27,#PWR62-64,#PWR115-121,C6,C88-89,C91-95,C100,C102,TP12,TP31,Q1,U8-10,SW_CH_DN1,SW_CH_UP1,SW_VOL_DN1,SW_VOL_UP1,FB3,L5",
+    "used_designators": "J1-3,J5,J9,J11,R8-9,R12-19,R21-42,R45,R61-70,D1-3,D42-45,#PWR1,#PWR3,#PWR13-14,#PWR18-24,#PWR26-27,#PWR62-67,#PWR70-71,#PWR115-121,C1-6,C8,C16-23,C88-89,C91-108,TP12,TP31,Q1-3,U2,U4,U6-10,SW_CH_DN1,SW_CH_UP1,SW_VOL_DN1,SW_VOL_UP1,FB3,L1,L4-7",
     "variants": []
   },
   "sheets": [
