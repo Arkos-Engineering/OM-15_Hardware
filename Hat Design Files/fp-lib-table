@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MM8108-MF15457") (type "KiCad") (uri "${KIPRJMOD}/Library/MM8108-MF15457.pretty") (options "") (descr "MM8108 module footprint MF15"))
+	(lib (name "SJ1-2503A") (type "KiCad") (uri "${KIPRJMOD}/Library/SJ1-2503A.pretty") (options "") (descr "Same Sky SJ1-2503A 2.5 mm jack"))
+	(lib (name "MP2672GD") (type "KiCad") (uri "${KIPRJMOD}/Library/MP2672GD.pretty") (options "") (descr "MP2672GD QFN-18 2x3 mm"))
+)

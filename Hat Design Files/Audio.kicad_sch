@@ -4757,6 +4757,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 142.24 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14585f36-28ec-43ed-90df-3a655cd935f8")
 		)
@@ -4910,6 +4921,17 @@
 			)
 		)
 		(property "Description" "Low Power Audio Codec with Audio Processing and Mono Class‑D Amplifier, VQFN-32"
+			(at 152.4 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "TLV320AIC3100"
 			(at 152.4 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5332,6 +5354,17 @@
 		)
 		(property "Description" "ESD protection diode, 3.3Vrwm, SOD-923"
 			(at 121.92 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 121.92 137.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6752,6 +6785,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 196.85 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ef91869b-aad7-4fc7-839a-7b89277ecafe")
 		)
@@ -7178,7 +7222,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "fd21bf40-5076-488f-a5b2-e60199dc006f")
 		(property "Reference" "J6"

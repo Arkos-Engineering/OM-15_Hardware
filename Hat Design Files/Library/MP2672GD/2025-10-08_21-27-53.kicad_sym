@@ -6,7 +6,7 @@
     (property "Value" "MP2672GD-0000-Z" (id 1) (at 20.32 7.62 0)
       (effects (font (size 1.524 1.524)))
     )
-    (property "Footprint" "QFN-18_2MMx3MM_MP2672_MNP_MPS" (id 2) (at 0 0 0)
+    (property "Footprint" "MP2672GD:QFN-18_2MMx3MM_MP2672_MNP_MPS" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
     (property "Datasheet" "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MP2672" (id 3) (at 0 0 0)
@@ -18,7 +18,7 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "QFN-18_2MMx3MM_MP2672_MNP_MPS" (id 6) (at 0 0 0)
+    (property "ki_fp_filters" "MP2672GD:QFN-18_2MMx3MM_MP2672_MNP_MPS" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "MP2672GD-0000-Z_0_1"

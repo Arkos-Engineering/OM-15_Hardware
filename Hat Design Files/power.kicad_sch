@@ -1185,7 +1185,7 @@
 					)
 				)
 			)
-			(property "Footprint" "QFN-18_2MMx3MM_MP2672_MNP_MPS"
+			(property "Footprint" "MP2672GD:QFN-18_2MMx3MM_MP2672_MNP_MPS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1241,7 +1241,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "QFN-18_2MMx3MM_MP2672_MNP_MPS"
+			(property "ki_fp_filters" "MP2672GD:QFN-18_2MMx3MM_MP2672_MNP_MPS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2607,12 +2607,6 @@
 		(uuid "c53c5713-6a3a-4c34-91bc-9a08952e09b0")
 	)
 	(junction
-		(at 160.02 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6d49cd0-baa3-44f9-93be-c79a3a7fbdf1")
-	)
-	(junction
 		(at 172.72 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2815,16 +2809,6 @@
 			(type default)
 		)
 		(uuid "160f78bd-ef80-473f-b571-b0af1c0e7b2c")
-	)
-	(wire
-		(pts
-			(xy 151.13 73.66) (xy 160.02 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "189a49de-562f-4b3d-93e4-6a371fd6cc15")
 	)
 	(wire
 		(pts
@@ -4138,7 +4122,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 73.66) (xy 172.72 73.66)
+			(xy 151.13 73.66) (xy 172.72 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4650,6 +4634,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "AO3401A"
+			(at 133.35 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7ac37e67-284c-4853-a45e-8ab01168b440")
 		)
@@ -4781,7 +4776,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFN-18_2MMx3MM_MP2672_MNP_MPS"
+		(property "Footprint" "MP2672GD:QFN-18_2MMx3MM_MP2672_MNP_MPS"
 			(at 82.55 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4910,7 +4905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
 			(at 68.58 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4934,6 +4929,17 @@
 		)
 		(property "Description" "Inductor"
 			(at 68.58 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "Bourns SRN6045TA-1R5Y"
+			(at 68.58 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,6 +6162,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "AP62300WU"
+			(at 177.8 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "f06d16ba-e8c0-4a4b-a5e6-b225afe85a29")
 		)
@@ -6376,7 +6393,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 41.91 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -6626,7 +6643,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 143.51 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -7299,7 +7316,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
 			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7321,8 +7338,19 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Bourns SRN6045TA-3R3Y"
 			(at 208.28 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "Bourns SRN6045TA-3R3Y"
+			(at 208.28 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7482,6 +7510,17 @@
 			)
 		)
 		(property "Description" "3A, 750kHz Buck DC/DC Converter, PFM for light load efficiency, 4.2V-18V input voltage, 0.8V-7V adjustable output voltage, TSOT-23-6"
+			(at 177.8 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "AP62300WU"
 			(at 177.8 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7668,6 +7707,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "AO3401A"
+			(at 180.34 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf5da976-1c2e-45b1-b18a-251f057f1df9")
 		)
@@ -7681,84 +7731,6 @@
 			(project "OpenManet_Harware"
 				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7/92800219-5028-4eed-b85c-30dc9cd8e8fc"
 					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 160.02 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "946807f0-b7d9-4ff2-b9d2-bce0b8c340ff")
-		(property "Reference" "TP31"
-			(at 165.862 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 165.608 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 165.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 160.02 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ed4fa60-7d02-48ae-b637-2123fede19ca")
-		)
-		(instances
-			(project "OpenManet_Harware"
-				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7/92800219-5028-4eed-b85c-30dc9cd8e8fc"
-					(reference "TP31")
 					(unit 1)
 				)
 			)
@@ -8199,7 +8171,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
 			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8221,8 +8193,19 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Bourns SRN6045TA-3R3Y"
 			(at 208.28 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "Bourns SRN6045TA-3R3Y"
+			(at 208.28 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

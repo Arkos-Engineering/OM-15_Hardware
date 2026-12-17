@@ -1056,7 +1056,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
 				(at 70.104 -47.498 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7409,6 +7409,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 49.53 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "956ac41c-e57b-494f-b682-95e1de0ae87d")
 		)
@@ -7537,7 +7548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x11_P2.54mm_Vertical"
 			(at 191.77 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7914,6 +7925,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 49.53 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7bfbd9dd-2533-4e0a-90e9-31adcd4ff8b9")
 		)
@@ -7961,7 +7983,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
 			(at 172.974 140.208 0)
 			(hide yes)
 			(show_name no)
@@ -8666,6 +8688,17 @@
 		)
 		(property "Description" "ESD protection diode, 3.3Vrwm, SOD-923"
 			(at 49.53 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 49.53 158.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,7 +9642,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 124.46 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -9735,6 +9768,17 @@
 				)
 			)
 		)
+		(property "PART-NUMBER" "ESD9B3.3ST5G"
+			(at 49.53 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f33d7af7-2118-4779-9838-77015390fdf3")
 		)
@@ -9806,6 +9850,17 @@
 		)
 		(property "Description" "Current limited power switch, single channel, 3.0V to 5.5V, 3A, SOT-23-6"
 			(at 121.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "AP22615AWU"
+			(at 121.92 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10535,6 +10590,17 @@
 		)
 		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 106.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART-NUMBER" "AO3401A"
+			(at 106.68 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
