@@ -4273,12 +4273,6 @@
 		(uuid "10a1ef4e-7cdc-4fe7-981b-09c868b6ab1a")
 	)
 	(junction
-		(at 161.29 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "25de4433-b151-49e0-b5ce-280966a948e8")
-	)
-	(junction
 		(at 101.6 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4441,12 +4435,6 @@
 		(uuid "d116c0b2-a2d4-47b3-9cac-828d45b7200a")
 	)
 	(junction
-		(at 73.66 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5f4a6ca-42f1-4a7b-b6e3-b26faed85130")
-	)
-	(junction
 		(at 105.41 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4561,16 +4549,6 @@
 			(type default)
 		)
 		(uuid "12214130-34fc-4966-88be-2717ba044cb2")
-	)
-	(wire
-		(pts
-			(xy 161.29 27.94) (xy 161.29 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16a162e3-2e44-4f7c-80e2-0df4190cdafe")
 	)
 	(wire
 		(pts
@@ -4954,7 +4932,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 39.37) (xy 74.93 39.37)
+			(xy 77.47 39.37) (xy 86.36 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5084,16 +5062,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 30.48) (xy 73.66 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1835cb7-40cd-447e-b434-e38e101bf13b")
-	)
-	(wire
-		(pts
 			(xy 44.45 176.53) (xy 44.45 175.26)
 		)
 		(stroke
@@ -5111,16 +5079,6 @@
 			(type default)
 		)
 		(uuid "a5bd187a-83aa-4956-911f-75ea796f3f21")
-	)
-	(wire
-		(pts
-			(xy 80.01 39.37) (xy 86.36 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a86d653c-dad0-4807-bc7b-7a0d3094cfa4")
 	)
 	(wire
 		(pts
@@ -5344,16 +5302,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 27.94) (xy 161.29 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0008e2c-468d-4824-a493-4e15c2dbbc34")
-	)
-	(wire
-		(pts
 			(xy 57.15 154.94) (xy 59.69 154.94)
 		)
 		(stroke
@@ -5381,16 +5329,6 @@
 			(type default)
 		)
 		(uuid "e5c97229-8c49-4f81-b0ce-5efc41bd58c5")
-	)
-	(wire
-		(pts
-			(xy 72.39 39.37) (xy 73.66 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb9555bd-ee58-4391-84ff-175821ce07ee")
 	)
 	(wire
 		(pts
@@ -5481,16 +5419,6 @@
 			(type default)
 		)
 		(uuid "f9fecfbe-2c44-4dfd-8f16-20d0acb8b006")
-	)
-	(wire
-		(pts
-			(xy 73.66 35.56) (xy 73.66 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc77cc34-dea6-422d-a852-9f2fcf83a8a4")
 	)
 	(global_label "AUDIO_I2S_SDI"
 		(shape output)
@@ -5974,7 +5902,7 @@
 	)
 	(global_label "5V"
 		(shape input)
-		(at 72.39 39.37 180)
+		(at 77.47 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5984,7 +5912,7 @@
 		)
 		(uuid "7db50451-fe11-4f7c-848a-1b92ffdbaf2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 67.1067 39.37 0)
+			(at 72.1867 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,85 +8976,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 73.66 33.02 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "866279ef-79ef-49e7-aef6-40ebf4607018")
-		(property "Reference" "R30"
-			(at 71.882 33.0101 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 75.438 33.0101 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fd5ba582-b68b-49e1-8a05-eb126aea90c1")
-		)
-		(pin "1"
-			(uuid "3dc87ea9-d48c-48c0-9168-33d0b6e717bf")
-		)
-		(instances
-			(project "OpenManet_Harware"
-				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7/92367071-aa5b-4436-ace2-fcd87d9cfb46"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 241.3 36.83 90)
 		(unit 1)
@@ -10129,85 +9978,6 @@
 			(project "OpenManet_Harware"
 				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7/92367071-aa5b-4436-ace2-fcd87d9cfb46"
 					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 77.47 39.37 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cf8fc891-9bc9-48de-a147-456970114d5a")
-		(property "Reference" "R31"
-			(at 77.4601 41.148 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 77.4601 37.592 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 77.47 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 77.47 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e687eda5-49d4-4d98-aea6-c4b5b747fef8")
-		)
-		(pin "1"
-			(uuid "762bb294-74fe-4c40-b639-037411741911")
-		)
-		(instances
-			(project "OpenManet_Harware"
-				(path "/211062ee-986d-4ef7-91e9-2db0f1c4e2a7/92367071-aa5b-4436-ace2-fcd87d9cfb46"
-					(reference "R31")
 					(unit 1)
 				)
 			)
